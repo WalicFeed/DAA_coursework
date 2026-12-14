@@ -393,3 +393,8 @@ Same answer
 Checking the results with code
 
 I wrote two files task1.py and task2.py to get the amount of print(n)'s and to see for myself how these function work. 
+
+References
+
+Recurrence pdf file in ocs(Document 9)
+https://habr.com/ru/articles/782608/
